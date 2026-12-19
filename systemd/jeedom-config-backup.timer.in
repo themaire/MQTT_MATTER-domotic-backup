@@ -1,0 +1,10 @@
+[Unit]
+Description=Sauvegarde quotidienne config Zigbee2MQTT + Matterbridge
+
+[Timer]
+OnCalendar=@ONCALENDAR@
+RandomizedDelaySec=20min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

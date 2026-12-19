@@ -1,0 +1,14 @@
+[Unit]
+Description=Sauvegarde config Zigbee2MQTT + Matterbridge vers le NAS
+Documentation=file://@PREFIX@/README.md
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=@USER@
+Group=@GROUP@
+ExecStart=@PREFIX@/backup.sh
+Nice=10
+IOSchedulingClass=idle
+TimeoutStartSec=15min
